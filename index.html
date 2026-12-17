@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Queering the City</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 100%; height: 100%; background: #002033; }
+    body { display: flex; flex-direction: column; align-items: center; padding: clamp(10px, 3vw, 40px); gap: 10px; }
+    main { flex: 1; width: min(100%, 780px); min-height: 0; display: flex; }
+    iframe { display: block; width: 100%; height: 100%; flex: 1; border: 0; background: #002033; }
+    a { color: #fff; font: 14px Arial, sans-serif; text-underline-offset: 3px; }
+    @media (max-width: 600px) { body { padding: 8px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <iframe
+      src="https://survey123.arcgis.com/share/7dfd1cc4be454de9ae5996d3a07e33fa"
+      title="Queering the City — Share Your Story"
+      allow="geolocation; camera"
+      allowfullscreen>
+    </iframe>
+  </main>
+  <a href="https://survey123.arcgis.com/share/7dfd1cc4be454de9ae5996d3a07e33fa" target="_blank" rel="noopener noreferrer">Open survey in a separate tab</a>
+</body>
+</html>
